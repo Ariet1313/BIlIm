@@ -1,6 +1,6 @@
 /* Лента «Бийик». Этот файл обновляет ИИ (ежедневная задача). Формат: window.FEED = <JSON>; */
 window.FEED = {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "2026-11-24-pitanie-615-tysyach-detey",
@@ -18,6 +18,24 @@ window.FEED = {
    "source": {
     "name": "Билим АКИpress",
     "url": "https://bilim.akipress.org/ru/news:2572363"
+   }
+  },
+  {
+   "id": "uni-bowdoin-2026-11-29",
+   "type": "uni",
+   "date": "2026-11-29",
+   "emoji": "🏛️",
+   "title": {
+    "ru": "Bowdoin: приём без учёта денег семьи — и для иностранцев",
+    "ky": "Bowdoin: үй-бүлөнүн акчасы кабыл алууга таасир этпейт"
+   },
+   "text": {
+    "ru": "Колледж Bowdoin (США) не смотрит на доход семьи при приёме иностранцев и покрывает всю рассчитанную нужду грантами — без кредитов. Заявки Early Decision 2 и Regular Decision — до 5 января.",
+    "ky": "АКШдагы Bowdoin колледжи чет өлкөлүктөрдү кабыл алууда үй-бүлөнүн кирешесин эске албайт жана эсептелген муктаждыкты толугу менен грант менен жабат — карызсыз. Early Decision 2 жана Regular Decision арыздары — 5-январга чейин."
+   },
+   "source": {
+    "name": "Bowdoin College",
+    "url": "https://www.bowdoin.edu/admissions/apply/international-students/"
    }
   },
   {
@@ -54,6 +72,24 @@ window.FEED = {
    "source": {
     "name": "Economist.kg",
     "url": "https://economist.kg/novosti/2026/11/25/kyrgyzstan-sirius-shkola-naukopark/"
+   }
+  },
+  {
+   "id": "2026-07-15-fact-alihan-osh-cornell",
+   "type": "fact",
+   "date": "2026-07-15",
+   "emoji": "🚀",
+   "title": {
+    "ru": "Из Оша — в Cornell на полном финансировании",
+    "ky": "Оштон Cornellге — толук каржылоо менен"
+   },
+   "text": {
+    "ru": "Алихан из Оша учился в обычной школе, потом получил 100% скидку в частной школе и полный грант в UWC ISAK Japan. Теперь он изучает электрическую и компьютерную инженерию в Cornell — учёбу финансирует университет.",
+    "ky": "Оштук Алихан кадимки мектепте окуп, кийин жеке мектептен 100% арзандатуу жана UWC ISAK Japanдан толук грант алган. Азыр ал Cornellде электр жана компьютердик инженерияны окуйт — окуусун университет каржылайт."
+   },
+   "source": {
+    "name": "Kaktus.media",
+    "url": "https://kaktus.media/doc/549084_kak_alihan_iz_osha_smog_postypit_na_grant_v_odin_iz_samyh_prestijnyh_yniversitetov_mira.html"
    }
   },
   {
